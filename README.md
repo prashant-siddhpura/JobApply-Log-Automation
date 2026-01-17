@@ -39,6 +39,7 @@ Gmail Ingestion Agent
 
 ## Tech Stack
 
+- ide: google antigravity
 - Language: Node.js (JavaScript)
 - APIs: Gmail API, Google Sheets API
 - Libraries:
@@ -58,25 +59,6 @@ Gmail Ingestion Agent
 - Secure OAuth handling
 - Fully automated execution
 
----
-
-## Project Structure
-
-job-ai-tracker/
-├── src/
-│   ├── agents/
-│   │   ├── gmailAgent.js
-│   │   ├── jobAgent.js
-│   │   └── sheetAgent.js
-│   ├── auth.js
-│   └── index.js
-├── credentials.json
-├── token.json
-├── jobs.json
-├── .env
-└── package.json
-
----
 
 ## How It Works
 
@@ -118,8 +100,7 @@ Subsequent runs use the saved token.
 
 - Console Logs: Processing status and extracted counts
 - Local Backup: jobs.json
-- Google Sheet:
-  Job Applications Tracker (AI)
+- Google Sheet: Runtime generated as sheet_config.json
 
 ---
 
