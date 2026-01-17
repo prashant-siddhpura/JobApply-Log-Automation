@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Google API Credentials & Tokens
+credentials.json
+token.json
+
+# Local App Data
+jobs.json
+sheet_config.json
+
+# OS generated files
+.DS_Store
+Thumbs.db
